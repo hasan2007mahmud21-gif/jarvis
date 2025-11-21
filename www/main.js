@@ -1,14 +1,12 @@
 $(document).ready(function () {
   $('.text').textillate({
-    loop: true,               
-    minDisplayTime: 1500,    
+    loop: true,
+    sync: true,              
     in: {
-      effect: 'bounceIn',     
-      sync: true
+      effect: 'bounceIn',
     },
     out: {
       effect: 'bounceOut',    
-      sync: true
     },
   });
 });
